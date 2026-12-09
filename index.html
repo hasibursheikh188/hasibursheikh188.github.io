@@ -32,7 +32,13 @@
       "https://hasibursheikh188.github.io/hasibur-rahman-3.jpg",
       "https://hasibursheikh188.github.io/hasibur-rahman-4.jpg",
       "https://hasibursheikh188.github.io/hasibur-rahman-5.jpg",
-      "https://hasibursheikh188.github.io/hasibur-rahman-6.jpg"
+      "https://hasibursheikh188.github.io/hasibur-rahman-6.jpg",
+      "https://hasibursheikh188.github.io/hasibur-rahman-7.jpg",
+      "https://hasibursheikh188.github.io/hasibur-rahman-8.jpg",
+      "https://hasibursheikh188.github.io/hasibur-rahman-9.jpg",
+      "https://hasibursheikh188.github.io/hasibur-rahman-10.jpg",
+      "https://hasibursheikh188.github.io/hasibur-rahman-11.jpg",
+      "https://hasibursheikh188.github.io/hasibur-rahman-12.jpg"
     ],
     "jobTitle": "Merchandiser",
     "worksFor": {
@@ -147,6 +153,8 @@
       font-weight: 700;
       font-size: 14px;
       transition: transform 0.15s ease, opacity 0.15s ease;
+      cursor: pointer;
+      border: none;
     }
     .btn:hover { transform: translateY(-2px); opacity: 0.94; }
     .btn-fb { background: #1877f2; color: #ffffff; }
@@ -197,23 +205,62 @@
 
     .gallery {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 14px;
+    }
+    .hidden-gallery {
+      display: none;
+      margin-top: 14px;
+    }
+    .hidden-gallery.show {
+      display: grid;
     }
     .photo-card {
       background: #111827;
       border: 1px solid #1f2937;
       border-radius: 14px;
       overflow: hidden;
+      display: flex;
+      flex-direction: column;
     }
     .photo-card img {
       width: 100%;
-      height: 230px;
+      height: 225px;
       object-fit: cover;
+      object-position: center 22%;
       display: block;
       transition: transform 0.25s ease;
     }
     .photo-card img:hover { transform: scale(1.03); }
+    .photo-cap {
+      padding: 10px 12px;
+      font-size: 13.5px;
+      color: #cbd5e1;
+      background: #0f172a;
+      border-top: 1px solid #1e293b;
+      line-height: 1.45;
+      flex-grow: 1;
+    }
+    .gallery-toggle-wrap {
+      text-align: center;
+      margin-top: 16px;
+    }
+    .toggle-btn {
+      font-family: 'Anek Bangla', sans-serif;
+      background: #1e293b;
+      color: #38bdf8;
+      border: 1px solid #334155;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+    .toggle-btn:hover {
+      background: #273549;
+      transform: translateY(-1px);
+    }
 
     .info-list { list-style: none; }
     .info-list li {
@@ -323,23 +370,62 @@
     <h2>📸 ছবি গ্যালারি</h2>
     <div class="gallery">
       <div class="photo-card">
-        <a href="hasibur-rahman-1.jpg" target="_blank"><img src="hasibur-rahman-1.jpg" alt="হাসিবুর রহমান - Hasibur Rahman Photo 1" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <a href="hasibur-rahman-1.jpg" target="_blank"><img src="hasibur-rahman-1.jpg" alt="হাসিবুর রহমান - স্নাতক (বি.এ.) সমাপনী উদযাপন" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">স্নাতক (বি.এ.) সমাপনী উদযাপন</div>
       </div>
       <div class="photo-card">
-        <a href="hasibur-rahman-2.jpg" target="_blank"><img src="hasibur-rahman-2.jpg" alt="হাসিবুর রহমান - Hasibur Rahman Photo 2" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <a href="hasibur-rahman-2.jpg" target="_blank"><img src="hasibur-rahman-2.jpg" alt="কোটালীপাড়া উপজেলা নির্বাহী অফিসার (UNO)-এর পক্ষ থেকে ফুলেল শুভেচ্ছা গ্রহণ - হাসিবুর রহমান" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">কোটালীপাড়া উপজেলা নির্বাহী অফিসার (UNO)-এর পক্ষ থেকে ফুলেল শুভেচ্ছা গ্রহণ</div>
       </div>
       <div class="photo-card">
-        <a href="hasibur-rahman-3.jpg" target="_blank"><img src="hasibur-rahman-3.jpg" alt="হাসিবুর রহমান - Hasibur Rahman Photo 3" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <a href="hasibur-rahman-6.jpg" target="_blank"><img src="hasibur-rahman-6.jpg" alt="প্রেস ইনস্টিটিউট বাংলাদেশ (পিআইবি)-তে মোবাইল সাংবাদিকতা প্রশিক্ষণ শেষে সনদ গ্রহণ - হাসিবুর রহমান" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">প্রেস ইনস্টিটিউট বাংলাদেশ (পিআইবি)-তে মোবাইল সাংবাদিকতাবিষয়ক প্রশিক্ষণ শেষে সনদ গ্রহণ</div>
       </div>
       <div class="photo-card">
-        <a href="hasibur-rahman-4.jpg" target="_blank"><img src="hasibur-rahman-4.jpg" alt="হাসিবুর রহমান - Hasibur Rahman Photo 4" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <a href="hasibur-rahman-7.jpg" target="_blank"><img src="hasibur-rahman-7.jpg" alt="দৈনিক নিরপেক্ষ-এর সম্পাদকের কাছ থেকে প্রেস আইডি কার্ড গ্রহণ - হাসিবুর রহমান" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">দৈনিক নিরপেক্ষ-এর সম্পাদকের কাছ থেকে প্রেস আইডি কার্ড গ্রহণ</div>
       </div>
       <div class="photo-card">
-        <a href="hasibur-rahman-5.jpg" target="_blank"><img src="hasibur-rahman-5.jpg" alt="হাসিবুর রহমান - Hasibur Rahman Photo 5" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <a href="hasibur-rahman-8.jpg" target="_blank"><img src="hasibur-rahman-8.jpg" alt="বি.এ. (ডিগ্রি) পরীক্ষা শেষে কলাবাড়ী সরকারি ডিগ্রি কলেজ কেন্দ্র, কোটালীপাড়া - হাসিবুর রহমান" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">বি.এ. (ডিগ্রি) পরীক্ষা শেষে — কলাবাড়ী সরকারি ডিগ্রি কলেজ কেন্দ্র, কোটালীপাড়া</div>
       </div>
       <div class="photo-card">
-        <a href="hasibur-rahman-6.jpg" target="_blank"><img src="hasibur-rahman-6.jpg" alt="হাসিবুর রহমান - Hasibur Rahman Photo 6" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <a href="hasibur-rahman-9.jpg" target="_blank"><img src="hasibur-rahman-9.jpg" alt="হাসিবুর রহমান (Hasibur Rahman) - ব্যক্তিগত পোর্ট্রেট" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">হাসিবুর রহমান — ব্যক্তিগত পোর্ট্রেট</div>
       </div>
+    </div>
+
+    <div id="moreGallery" class="gallery hidden-gallery">
+      <div class="photo-card">
+        <a href="hasibur-rahman-5.jpg" target="_blank"><img src="hasibur-rahman-5.jpg" alt="হাসিবুর রহমান - ফরমাল পোর্ট্রেট" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">হাসিবুর রহমান — ফরমাল পোর্ট্রেট</div>
+      </div>
+      <div class="photo-card">
+        <a href="hasibur-rahman-3.jpg" target="_blank"><img src="hasibur-rahman-3.jpg" alt="জাতীয় স্মৃতিসৌধ, সাভার - হাসিবুর রহমান" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">জাতীয় স্মৃতিসৌধ, সাভার — বিজয়ের মুহূর্ত</div>
+      </div>
+      <div class="photo-card">
+        <a href="hasibur-rahman-12.jpg" target="_blank"><img src="hasibur-rahman-12.jpg" alt="পিআইবি-তে অনুসন্ধানমূলক রিপোর্টিং প্রশিক্ষণ শেষে সনদ গ্রহণ - হাসিবুর রহমান" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">পিআইবি-তে অনুসন্ধানমূলক রিপোর্টিং প্রশিক্ষণ শেষে সনদ গ্রহণ</div>
+      </div>
+      <div class="photo-card">
+        <a href="hasibur-rahman-10.jpg" target="_blank"><img src="hasibur-rahman-10.jpg" alt="পিআইবি-তে কোটালীপাড়া ও কাশিয়ানী উপজেলার সাংবাদিকদের প্রশিক্ষণ কর্মশালা" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">পিআইবি-তে কোটালীপাড়া ও কাশিয়ানী উপজেলার সাংবাদিকদের প্রশিক্ষণ কর্মশালা</div>
+      </div>
+      <div class="photo-card">
+        <a href="hasibur-rahman-4.jpg" target="_blank"><img src="hasibur-rahman-4.jpg" alt="দায়িত্ব পালনের একটি মুহূর্ত - লোহারংক, কোটালীপাড়া - হাসিবুর রহমান" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">দায়িত্ব পালনের একটি মুহূর্ত — লোহারংক, কোটালীপাড়া</div>
+      </div>
+      <div class="photo-card">
+        <a href="hasibur-rahman-11.jpg" target="_blank"><img src="hasibur-rahman-11.jpg" alt="এসএসসি ২০১৭ ব্যাচ (Ever Glow 17) প্রীতি ফুটবল ম্যাচ - হাসিবুর রহমান" loading="lazy" onerror="this.closest('.photo-card').style.display='none'" /></a>
+        <div class="photo-cap">এসএসসি ২০১৭ ব্যাচ (Ever Glow 17)-এর প্রীতি ফুটবল ম্যাচ</div>
+      </div>
+    </div>
+
+    <div class="gallery-toggle-wrap">
+      <button type="button" id="toggleGalleryBtn" class="toggle-btn" onclick="toggleMorePhotos()">
+        📸 আরও ছবি দেখুন (+৬টি)
+      </button>
     </div>
 
     <h2>📍 স্থায়ী ঠিকানা ও যোগাযোগ</h2>
@@ -358,5 +444,19 @@
       © 2026 Hasibur Rahman (হাসিবুর রহমান) • Kotalipara, Gopalganj
     </footer>
   </div>
+
+  <script>
+    function toggleMorePhotos() {
+      var box = document.getElementById("moreGallery");
+      var btn = document.getElementById("toggleGalleryBtn");
+      if (box.classList.contains("show")) {
+        box.classList.remove("show");
+        btn.innerText = "📸 আরও ছবি দেখুন (+৬টি)";
+      } else {
+        box.classList.add("show");
+        btn.innerText = "🔼 অতিরিক্ত ছবি লুকান";
+      }
+    }
+  </script>
 </body>
 </html>
